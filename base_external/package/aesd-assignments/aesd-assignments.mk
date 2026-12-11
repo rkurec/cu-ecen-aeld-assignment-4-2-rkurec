@@ -6,7 +6,7 @@
 ##############################################################
 
 # The contents below reference my assignment 3 git contents
-AESD_ASSIGNMENTS_VERSION = 45b212afc1db8d1b15c61a1a5b15892024f20065
+AESD_ASSIGNMENTS_VERSION = b6cb06af1758e5b0f3606c66d95152c0466c3d1e
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
 # Your site should start with git@github.com:
@@ -23,6 +23,7 @@ define AESD_ASSIGNMENTS_INSTALL_TARGET_CMDS
 	$(INSTALL) -D -m 0755 $(@D)/finder-app/writer $(TARGET_DIR)/usr/bin/writer
 	$(INSTALL) -D -m 0755 $(@D)/finder-app/finder.sh $(TARGET_DIR)/usr/bin/finder.sh
 	$(INSTALL) -D -m 0755 $(@D)/finder-app/finder-test.sh $(TARGET_DIR)/usr/bin/finder-test.sh
+	$(INSTALL) -D -m 0755 $(@D)/finder-app/username.txt $(TARGET_DIR)/usr/bin/conf/username.txt
 endef
 
 $(eval $(generic-package))
