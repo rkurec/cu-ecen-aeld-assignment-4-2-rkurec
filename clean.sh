@@ -1,10 +1,6 @@
 #!/bin/sh
-cd buildroot
-echo "Cleaning buildroot"
-pwd
-echo "make clean"
-make clean
-echo "make distclean"
-make distclean
-cd ..
+echo "Cleaning buildroot dist and obj..."
+make -C buildroot clean
+echo "make -C buildroot distclean"
+make -C buildroot distclean
 echo "Done cleaning buildroot!"
